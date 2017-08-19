@@ -10,3 +10,10 @@ Project 1 is dedicated to game-dev technology, removing any design consideration
 
 # History of P1
 In the past, Project 1 involved the laborious re-creation of an entire classic game world. Laborious is the proper term, as students often found themselves...
+
+# Benefits of the P1 Zelda Template
+The P1 Zelda template removes much of the tedium from Project 1. It does so via the following features...
+1. The 494 Map Generation Feature
+The 494 Template provides new menu options within Unity, that allow students to automatically place every tile in a dungeon, using only a PNG of the dungeon. In the past, recreating the entire dungeon involved clicking and dragging a tile object into the scene 2992 times (17 rooms x 11 x 16 tiles per room). Comparatively, the "494 Map Generation" menu option does the same, and requires only 3 clicks.
+2. The 494 Modify Prefabs Feature
+When looking at Zelda's first dungeon, it becomes immediately clear that there are only a small number of object types that make up the dungeon (for instance, floor tiles, wall tiles, water tiles, pushable blocks, statues, doorways, locked doors, etc). An experienced Unity programmer would want to make a prefab for each tile type, and then disperse them throughout the map. The "494 Modify Prefabs" menu option automatically distributes the proper prefabs into the map once they are created.
