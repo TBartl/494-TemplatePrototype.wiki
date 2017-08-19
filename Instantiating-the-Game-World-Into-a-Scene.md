@@ -27,6 +27,33 @@ A new "Tutorial" scene was included in the unitypackage you imported. Find it in
 
 ### What are these weird things in the scene?
 
-In the "Tutorial" scene, you should an oddly-textured ball centered between some blocks. What could it mean?
+In the "Tutorial" scene, you should find an oddly-textured ball centered between some blocks. What could it mean?
 
 ![](https://i.imgur.com/glfSicx.png)
+
+Run the game. You should see this--
+
+![](https://i.imgur.com/EgLHllU.png)
+
+With the game running, mess around a bit. Try...
+1. Using the arrow keys to slowly move the ball. Run into one of the blocks.
+2. Press the space bar a few times.
+3. Heed the tips in the UI.
+
+If you want to know how to do the screen-shake effect, the red-ball collision effect, or the moving UI box, take a good look at the "Camera Container", "TUTORIAL_494FunBall", and "TUTORIAL_MessagePanel" objects in the hierarchy view, respectively.
+
+### Create our Dungeon Scene
+1. Click the File -> New Scene menu item.
+2. Save the scene (ctrl-s) (do this often!)
+3. Click the 494 -> Parse and Generate Map menu item.
+4. Click the Input Map Texture box (the dark box that says "None (Texture 2D)").
+![](https://i.imgur.com/mUNdktP.png)
+5. In the "Select Texture2D" window that appears, select the "ZeldaMap" PNG file (this is the file shown in part 1 of the tutorial!).
+6. Click "Generate" (wait for a few moments. The console view should say "Map Generation Successful!")
+7. Double click the new "Level" object in your Hierarchy view. You should see--
+
+![](https://i.imgur.com/ZPvy2Y4.png)
+
+Toggle the small "2D" button in the top-left of the Scene view to get a convenient 2D-perspective on the scene.
+
+![](https://i.imgur.com/V09P86Z.png)
