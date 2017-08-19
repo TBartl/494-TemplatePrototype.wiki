@@ -9,6 +9,10 @@ At the University of Michigan, we have three months to meet these objectives, wh
 Project 1 is dedicated to game-dev technology, removing any design considerations from the students.
 
 # History of P1
+Take a look at this image of Zelda's first dungeon.
+
+![](https://www.zeldadungeon.net/Zelda01/Walkthrough/02/Eagle-Map.png)
+
 In the past, Project 1 involved the laborious re-creation of an entire classic game world. Laborious is the proper term, as students often found themselves...
 
 # Benefits of the P1 Zelda Template
