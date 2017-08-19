@@ -57,3 +57,16 @@ If you want to know how to do the screen-shake effect, the red-ball collision ef
 Toggle the small "2D" button in the top-left of the Scene view to get a convenient 2D-perspective on the scene.
 
 ![](https://i.imgur.com/V09P86Z.png)
+
+Zoom in (scroll wheel), click on a tile, and realize that the PNG you provided earlier has been broken up into discrete objects!
+
+![](https://i.imgur.com/1igxz7G.png)
+
+In the hierarchy, you can see that...
+1. There are many of these tile objects
+2. They are organized into rooms
+3. They are ALL instances of a generic Tile_NONE prefab (click "Prefab -> Select" in the Inspector view to see this).
+![](http://bit.ly/2x1hXE7)
+
+# In Conclusion...
+What used to take students days, the splitting of a dungeon .PNG into tile gameobjects, has taken us less than 30 minutes. In the next part we will create a Player GameObject to inhabit this new world.
