@@ -12,7 +12,7 @@ Project 1 is dedicated to game-dev technology, removing any design consideration
 In the past, Project 1 involved the laborious re-creation of an entire classic game world. Laborious is the proper term, as students often found themselves...
 
 # Benefits of the P1 Zelda Template
-The P1 Zelda template removes much of the tedium from Project 1. It does so via two new, custom editor features, both of which may be seen in the screenshot below.
+The P1 Zelda template removes much of the tedium from Project 1. It does so via two new, custom editor features, both of which may be seen in the screenshot below, and accessed via the new "494" menu option in Unity.
 
 ![](http://i.imgur.com/5D8qulF.png)
 
