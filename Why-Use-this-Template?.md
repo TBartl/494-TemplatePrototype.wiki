@@ -13,6 +13,8 @@ Take a look at this image of Zelda's first dungeon.
 
 ![](https://www.zeldadungeon.net/Zelda01/Walkthrough/02/Eagle-Map.png)
 
+If you zoom in, you'll see that the dungeon is comprised of small, 16x16 pixel "tiles". There are 2,992 of them, and in the past, students needed to create each one of them separately. Clicking and dragging a "Tile" prefab into the scene 2,992 times. Aligning them perfectly. It was tedious work that imparted no wisdom-- a waste of time.
+
 In the past, Project 1 involved the laborious re-creation of an entire classic game world. Laborious is the proper term, as students often found themselves...
 
 # Benefits of the P1 Zelda Template
