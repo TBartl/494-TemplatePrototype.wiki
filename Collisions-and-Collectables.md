@@ -1,4 +1,4 @@
 # In Conclusion...
 
 
-[[Previous Section|Behaviors]] - [[Next Section|Basic UI and Game-State Feedback]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|Behaviors]] - [[Next Section|Basic UI and Game-State Feedback]]
