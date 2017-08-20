@@ -9,7 +9,7 @@ In Unity, GameObjects rely on their components to accomplish anything, be it ren
 
 To get the movement started, give our Player GameObject a Rigidbody component. Run the game.
 
-![](https://i.imgur.com/2s3TN72.gifv)
+![](http://bit.ly/2vPAeFK)
 
 
 
