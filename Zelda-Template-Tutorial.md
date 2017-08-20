@@ -7,4 +7,4 @@
 6. [[Basic UI and Game-State Feedback]]
 7. [[Basic Audio]]
 8. [[Basic Combat]]
-9. [[Basic Animations]]
+9. [[Basic Animation]]
