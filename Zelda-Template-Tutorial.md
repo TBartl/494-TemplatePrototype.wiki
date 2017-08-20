@@ -1,4 +1,6 @@
 ## Contents
+Obtain the template on Canvas in the "files" tab (p1 folder).
+
 1. [[Why Use this Template?]]
 2. [[Instantiating the Game World Into a Scene]]
 3. [[Creating the Player Prefab]]
