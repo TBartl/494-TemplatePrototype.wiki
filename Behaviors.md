@@ -29,7 +29,7 @@ Re-type (yes, do it) the code below, reading the comments.
 
 ![](http://bit.ly/2vQaZ6m)
 
-Switch back to the Unity Editor and wait for the new component to compile. If the console view doesn't show any errors, run the game. If you have a controller, plug it into a USB slot and see if it works too when you re-run the game.
+Switch back to the Unity Editor and wait for the new component to compile. If the console view doesn't show any errors, run the game. If you have a controller, plug it into a USB slot and see if it works too when you re-run the game. If you aren't seeing any changes, check to ensure you saved your new code.
 
 ![](http://bit.ly/2vPPceR)
 
@@ -40,6 +40,27 @@ There are several problems with out movement.
 This may be fixed by adding a conditional to the GetInput() method of our ArrowKeyMovement component--
 
 ![](http://bit.ly/2vQe7iN)
+
+Our ArrowKeyMovement component now allows movement only in 4 directions! 
+
+![](http://bit.ly/2vQoCCI)
+
+### The Player needs to move faster!
+
+We could hardcode a particular speed-of-movement into our ArrowKeyMovement component, but we'll gain the ability to experiment at runtime if we create a new inspector field instead. We can introduce a new inspector field, "Movement Speed", by adding the following code to the top of the ArrowKeyMovement component--
+
+![](http://bit.ly/2vQcqSb)
+
+If you look at your ArrowKeyMovement component in the inspector, you'll see that our public float has become a field!
+
+![](http://bit.ly/2vQezNE)
+
+This will happen to almost ANY variable we make public in our components.
+Next, we need to change a line of code to actually use this new public variable--
+
+![](http://bit.ly/2vPQuXf)
+
+Run the game! If you aren't seeing any changes, check to ensure you saved your new code.
 
 # In Conclusion...
 
