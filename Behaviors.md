@@ -62,7 +62,14 @@ Next, we need to change a line of code to actually use this new public variable-
 
 Run the game! If you aren't seeing any changes, check to ensure you saved your new code.
 
+![](http://bit.ly/2x3s3V5)
+
+Notice that, as shown in the gif above, you may tweak your movement speed at runtime! This is an extremely powerful feature of Unity, allowing game designers to tweak variables while playing. Use this to tweak the speed until it feels right.
+
+When you end the game, you'll lose the tweaks you made, so be sure to plug those changes back in once the game ends, then save your scene.
+
 # In Conclusion...
+
 
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|Creating the Player Prefab]] - [[Next Section|Collisions and Collectables]]
