@@ -1,4 +1,4 @@
 # In Conclusion...
 
 
-[[Previous Section|Basic Audio]] - [[Next Section|Basic Combat]]
+[[Previous Section|Basic UI and Game-State Feedback]] - [[Next Section|Basic Combat]]
