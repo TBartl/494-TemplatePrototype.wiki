@@ -99,4 +99,4 @@ Nice!
 
 # In Conclusion...
 
-[[Contents|Zelda Template Tutorial]] - [[Previous Section|Instantiating the Game World Into a Scene]] - [[Next Section|Behaviors]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t2]] - [[Next Section|zelda_t4]]
