@@ -21,7 +21,17 @@ The Player GameObject's SpriteRenderer component is now rendering the "link_spri
 
 ![](https://i.imgur.com/3nedbwY.png)
 
+If we toggle 2D mode off in our scene view, something odd happens...
 
+![](https://i.imgur.com/KCDnNOJ.png)
+
+Link has fallen behind a block tile! This is happening because the block and player gameobject are at the same z-value, and Unity has no idea which one is more important-- we can tell Unity how we want to layer sprites via the SpriteRenderer Component's "Order in Layer" property.
+
+![](https://i.imgur.com/xcy1G17.png)
+
+This results in the intended rendering behavior.
+
+![](https://i.imgur.com/qn6kycx.png)
 
 # In Conclusion...
 
