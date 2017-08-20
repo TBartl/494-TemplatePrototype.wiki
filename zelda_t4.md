@@ -114,4 +114,4 @@ Feeding this tile map text file to the 494 -> Modify Tile Prefabs tool will gene
 
 
 
-[[Contents|Zelda Template Tutorial]] - [[Previous Section|Creating the Player Prefab]] - [[Next Section|Collisions and Collectables]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t3]] - [[Next Section|zelda_t5]]
