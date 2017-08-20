@@ -58,7 +58,7 @@ If you look at your ArrowKeyMovement component in the inspector, you'll see that
 This will happen to almost ANY variable we make public in our components.
 Next, we need to change a line of code to actually use this new public variable--
 
-![](http://bit.ly/2vPQuXf)
+![](http://bit.ly/2vQ0VdC)
 
 Run the game! If you aren't seeing any changes, check to ensure you saved your new code.
 
