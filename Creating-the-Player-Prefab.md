@@ -80,7 +80,9 @@ In order to display all of the current room, we'll need to increase the size of 
 
 If you recall from Zelda, the top portion of the screen will be covered in UI, so don't worry about it for now.
 
+### Turning off Anti-Aliasing
 
+Anti-Aliasing is a computer graphics technique that aims to "soften" jagged-looking edges when objects don't perfectly align with a display's pixel grid. 
 
 # In Conclusion...
 
