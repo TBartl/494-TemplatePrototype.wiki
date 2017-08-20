@@ -68,6 +68,20 @@ The NES system originally output video data in 256x240 pixel grids. We can emula
 
 ![](http://bit.ly/2vOSK19)
 
+We're getting close!
+
+![](http://bit.ly/2vPpYgV)
+
+### Sizing and moving the camera
+
+In order to display all of the current room, we'll need to increase the size of the camera's viewing area, and adjust it to line up well with the room. We can do so via the "size" property of the Camera GameObject's Camera component--
+
+![](http://bit.ly/2vOW2RZ)
+
+If you recall from Zelda, the top portion of the screen will be covered in UI, so don't worry about it for now.
+
+
+
 # In Conclusion...
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|Instantiating the Game World Into a Scene]] - [[Next Section|Behaviors]]
