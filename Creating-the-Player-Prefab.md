@@ -26,4 +26,4 @@ The Player GameObject's SpriteRenderer component is now rendering the "link_spri
 # In Conclusion...
 
 
-[[Previous Section|Instantiating the Game World Into a Scene]] - [[Next Section|Behaviors]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|Instantiating the Game World Into a Scene]] - [[Next Section|Behaviors]]
