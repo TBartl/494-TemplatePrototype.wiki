@@ -47,7 +47,7 @@ Now move the Camera gameobject and the Player gameobject into the first dungeon 
 
 ![](http://bit.ly/2vOAmp4)
 
-
+If you play the game, you'll notice the annoying red of the background. You may also notice how the camera is showing far more than the first room. These are problems we can fix by altering the camera's aspect ratio.
 
 # In Conclusion...
 
