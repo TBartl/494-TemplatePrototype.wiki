@@ -47,7 +47,26 @@ Now move the Camera gameobject and the Player gameobject into the first dungeon 
 
 ![](http://bit.ly/2vOAmp4)
 
-If you play the game, you'll notice the annoying red of the background. You may also notice how the camera is showing far more than the first room. These are problems we can fix by altering the camera's aspect ratio.
+If you play the game, you'll notice the annoying red of the background. You may also notice how the camera is showing far more than the first room. These are problems we can fix by tweaking some properties of our camera.
+
+### Using an Orthographic Camera
+Our camera is "perspective" at the moment. This means that its viewing frustum (the white lines coming out of it) is pyramid-shaped--
+
+![](http://bit.ly/2vOB71j)
+
+This is great for 3D games, as perspective cameras have field-of-view, which makes depth perception easier.
+
+This is a 2D game though, so we're better off with an orthographic camera. Make the change.
+
+![](http://bit.ly/2vOASn0)
+
+![](http://bit.ly/2vOz9hz)
+
+### 256:240 Aspect Ratio
+
+The NES system originally output video data in 256x240 pixel grids. We can emulate this with a 256:240 aspect ratio.
+
+![](http://bit.ly/2vOSK19)
 
 # In Conclusion...
 
