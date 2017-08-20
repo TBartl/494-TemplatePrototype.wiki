@@ -8,4 +8,4 @@
 
 
 
-[[Contents|Zelda Template Tutorial]] - [[Previous Section|Behaviors]] - [[Next Section|Basic UI and Game-State Feedback]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
