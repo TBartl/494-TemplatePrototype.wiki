@@ -21,3 +21,9 @@ The Player GameObject's SpriteRenderer component is now rendering the "link_spri
 
 ![](https://i.imgur.com/3nedbwY.png)
 
+
+
+# In Conclusion...
+
+
+[[Previous Section|Instantiating the Game World Into a Scene]] - [[Next Section|Giving our Player GameObject Behaviors]]
