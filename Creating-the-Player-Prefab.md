@@ -95,7 +95,7 @@ We can remove this nasty visual artifact by disabling anti-aliasing (and to be c
 
 ![](http://bit.ly/2x2ow9A)
 
-NICE
+Nice!
 
 # In Conclusion...
 
