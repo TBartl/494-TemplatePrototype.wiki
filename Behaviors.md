@@ -66,7 +66,45 @@ Run the game! If you aren't seeing any changes, check to ensure you saved your n
 
 Notice that, as shown in the gif above, you may tweak your movement speed at runtime! This is an extremely powerful feature of Unity, allowing game designers to tweak variables while playing. Use this to tweak the speed until it feels right.
 
-When you end the game, you'll lose the tweaks you made, so be sure to plug those changes back in once the game ends, then save your scene.
+When you end the game, you'll lose the tweaks you made, so be sure to plug those changes back in, then save your scene.
+
+# Environment Behavior
+
+With out Player gameobject now moving about, a problem has become painfully clear--
+
+![](http://bit.ly/2x396lt)
+
+There are no collisions on anything. Our player may walk through solid objects and walls!
+
+## Creating a Tile_WALL prefab.
+
+If you look in the "Level" gameobject in the Hierarchy, you'll see that it contains a lot of room gameobjects that in turn contain many tile gameobjects. These tile gameobjects are all instanced from the Tile_NONE prefab in your _GeneratedAssets folder. You can tell by clicking the "Select" button next to the "Prefab" field in the inspector--
+
+![](http://bit.ly/2x3ppyF)
+
+If you examine the Tile_NONE prefab, you'll see that it's very plain. It does nothing but display itself via a sprite renderer--
+
+![](http://bit.ly/2x3nxWx)
+
+Our goals here are to...
+1. Create a new Tile_SOLID prefab that the player cannot walk through.
+2. Associate every solid-looking tile in the scene with that prefab.
+
+This is where the "494 -> Modify Tile Prefabs" menu button comes in.
+
+![](http://bit.ly/2x3wBe5)
+
+The "Modify Tile Prefabs" window that appears requests something known as a "Tile Prefabs Map". This is a space-delimited text file that specifies which tile images correspond to which prefabs. Check this out--
+
+![](http://bit.ly/2x3JR2v)
+
+On the left, you see Resources/Zelda/ZeldaTilePrefabMap.txt. On the right, you see _GeneratedAssets/TileSpriteSheet.png. The tile map text file specifies which prefab each image on the right will become associated with. Like so--
+
+![](http://bit.ly/2x3uxCT)
+
+The red line shows the prefab Tile_NULL becoming associated with the black tile. The blue line shows the Tile_WALL prefab becoming associated with what looks like the wall-corner tile, and so on.
+
+
 
 # In Conclusion...
 
