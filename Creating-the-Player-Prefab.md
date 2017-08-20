@@ -39,6 +39,16 @@ If you run the game, there's a chance you'll see this...
 
 ![](http://bit.ly/2vOCHjO)
 
+The weird horizon-like background is Unity's default Skybox. Let's change it to an annoying red instead. On the Camera GameObject, set the "Clear Flags" field to "Solid Color", then change the Background field to be red.
+
+![](http://bit.ly/2vOETbg)
+
+Now move the Camera gameobject and the Player gameobject into the first dungeon room, like so--
+
+![](http://bit.ly/2vOAmp4)
+
+
+
 # In Conclusion...
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|Instantiating the Game World Into a Scene]] - [[Next Section|Behaviors]]
