@@ -30,4 +30,4 @@ When looking at Zelda's first dungeon, it becomes immediately clear that there a
 # In Conclusion...
 In this section, we motivated usage of the P1 Template. In the next part, we'll obtain the template and put it to use generating our map.
 
-[[Instantiating the Game World Into a Scene]Next]
+[[Next Section|Instantiating the Game World Into a Scene]]
