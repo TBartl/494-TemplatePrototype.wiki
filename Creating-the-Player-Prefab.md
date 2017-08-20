@@ -82,7 +82,12 @@ If you recall from Zelda, the top portion of the screen will be covered in UI, s
 
 ### Turning off Anti-Aliasing
 
-Anti-Aliasing is a computer graphics technique that aims to "soften" jagged-looking edges when objects don't perfectly align with a display's pixel grid. 
+Anti-Aliasing is a computer graphics technique that aims to "soften" jagged-looking edges when objects don't perfectly align with a display's pixel grid. Here's an example--
+![](https://qph.ec.quoracdn.net/main-qimg-10856ecbea4f439fb9fb751d41ff704a)
+
+As it turns out, anti-aliasing isn't useful in pixel-art games, and can lead to some nasty artifacts. You may have noticed the nasty "tear" that sometimes occurs between our tile objects--
+
+
 
 # In Conclusion...
 
