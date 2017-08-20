@@ -87,7 +87,15 @@ Anti-Aliasing is a computer graphics technique that aims to "soften" jagged-look
 
 As it turns out, anti-aliasing isn't useful in pixel-art games, and can lead to some nasty artifacts. You may have noticed the nasty "tear" that sometimes occurs between our tile objects--
 
+![](http://bit.ly/2x2xHa6)
 
+We can remove this nasty visual artifact by disabling anti-aliasing (and to be clear, most 3D games benefit greatly from having it!). To do so, go to Edit -> Project Settings -> Quality, and adjust the "Anti Aliasing" field in the inspector.
+
+![](http://bit.ly/2x1VPtf)
+
+![](http://bit.ly/2x2ow9A)
+
+NICE
 
 # In Conclusion...
 
