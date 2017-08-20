@@ -104,7 +104,11 @@ On the left, you see Resources/Zelda/ZeldaTilePrefabMap.txt. On the right, you s
 
 The red line shows the prefab Tile_NULL becoming associated with the black tile. The blue line shows the Tile_WALL prefab becoming associated with what looks like the wall-corner tile, and so on.
 
+Feeding this tile map text file to the 494 -> Modify Tile Prefabs tool will generate a new Tile_WALL prefab for us, and change the designated gameobjects to associate with said prefab. Do so now and click "Check Updates". The window will show you--
 
+
+
+ 
 
 # In Conclusion...
 
