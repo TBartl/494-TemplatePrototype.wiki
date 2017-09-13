@@ -30,7 +30,7 @@ Don't forget to drag the rupee sound clip into the Collector component's new fie
 
 ![](http://bit.ly/2h1AZ5Y)
 
-# In Conclusion...
+
 
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t6]] - [[Next Section|zelda_t8]]
