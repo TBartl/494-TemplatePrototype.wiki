@@ -104,14 +104,26 @@ On the left, you see Resources/Zelda/ZeldaTilePrefabMap.txt. On the right, you s
 
 The red line shows the prefab Tile_NULL becoming associated with the black tile. The blue line shows the Tile_WALL prefab becoming associated with what looks like the wall-corner tile, and so on.
 
-Feeding this tile map text file to the 494 -> Modify Tile Prefabs tool will generate a new Tile_WALL prefab for us, and change the designated gameobjects to associate with said prefab. Do so now and click "Check Updates". The window will show you--
+Feeding this tile map text file to the 494 -> Modify Tile Prefabs tool will generate a new Tile_WALL prefab for us, and change the designated gameobjects to associate with said prefab. Do so now and click "Check Updates". The window will show you some stats about how many tiles objects are about to be changed.
 
+If you look at the scene view (and move your mouse so it updates), you should see--
+![](http://bit.ly/2h25V6k)
+...every tile object that will change has been highlighted! Read the warning, then click "I Accept". If the script causes a bunch of errors, restart Unity.
 
+Navigate to the Tile_WALL prefab in Assets/_GeneratedAssets. Give this prefab a box collider. This will propagate the change to every Tile_WALL instance in the scene (may take a minute).
 
+If you play the game, you'll notice Link can still walk through walls. This is because the player gameobject doesn't have a collider yet! Give it a box collider!
+
+If collisions still don't work, check to ensure that Link is on the same Z-value as the tile objects--
+![](http://bit.ly/2h2a9uP)
+
+ Move him to the right place on the z-axis, then toggle the Rigidbody component's constraint properties to prevent him from moving on the Z-axis, or rotating--
+
+![](http://bit.ly/2h268Xa)
  
 
 # In Conclusion...
-
+In this part, we've created a player avatar object, programmed it to move, and built collisions into the world!
 
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t3]] - [[Next Section|zelda_t5]]
