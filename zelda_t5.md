@@ -52,5 +52,15 @@ Let's create a new component to keep track of things our player is carrying! Add
 
 ![](http://bit.ly/2h2P8A6)
 
+This component will allow any gameobject to hold and track the number of rupees it has. Let's revise the Collector component so that it uses the Player's Inventory component to track collected rupees.
+
+![](http://bit.ly/2h2K9PJ)
+
+Line 7 adds an Inventory variable so we can store a reference to this gameobject's inventory.
+Line 12 tries to grab a reference to this gameobject's inventory, if possible, when the gameobject is spawned.
+Lines 13-15 print a warning message if someone tries to use a Collector component without also having an inventory component.
+Lines 24-25 check to make sure we have an inventory, and if so, we add a rupee to it.
+
+In order to verify that our rupees are piling up as we collect them, we could either print the value of inventory.GetRupees() to the console, or we could create a UI element. We'll do the latter in the next part.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
