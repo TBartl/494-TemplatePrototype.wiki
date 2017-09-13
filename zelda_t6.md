@@ -36,6 +36,6 @@ This component takes an Inventory component from the inspector, so drag the play
 
 Play the game and verify that the text gameobject shows the number of rupees the player is carrying.
 
-# In Conclusion...
+
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t5]] - [[Next Section|zelda_t7]]
