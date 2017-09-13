@@ -16,8 +16,41 @@ We want to detect collisions with the rupee, but we don't actually want the rupe
 
 ![](http://bit.ly/2h1NxKA)
 
+We'll eventually want to place many rupees (or spawn them from defeated enemies), so create a rupee prefab by dragging the rupee gameobject from the hierarchy view to the project view. Place a few more rupees around.
+
+![](http://bit.ly/2h2RmiD)
+
 ## Responding to Collisions
 
+When the player touches a rupee, we would like to do two things.
+1. Increment a variable keeping track of our rupee count.
+2. Destroy the rupee object we just "collected".
+
+We'll need to use code to respond to collisions. Create a new component on the Player gameobject. Call it "Collector". This component will allow gameobjects to detect and collect collectables like rupees. By splitting this off into a separate script (rather than placing the logic into the ArrowKeyMovement component), we gain flexibility-- we could create enemies that collect things if we wanted to, simply by giving the enemy the Collector component!
+
+![](http://bit.ly/2h2JIVB)
+
+When our Player collides with the trigger box collider of the rupee, the OnTriggerEnter function gets called (but only if it is spelled exactly that way! Be wary of capitalization!).
+
+Notice that this code checks the tag of the object we collide with. Our rupees don't have a tag yet, so we'll need to create and assign a new tag to the rupee prefab.
+
+Highlight the rupee prefab, and give it a new tag--
+
+![](http://bit.ly/2h2Idqr)
+
+After creating the "rupee" tag, you will need to return to the rupee prefab to actually assign it--
+
+![](http://bit.ly/2h2J6iL)
+
+Test the game and verify you can collect the rupees and see the debug messages.
+
+## Storing the data
+
+At the moment, we're sending debug messages when we collect a rupee. Ideally, we want to increment a counter, so we can track how many we have picked up!
+
+Let's create a new component to keep track of things our player is carrying! Add a new component to the Player gameobject. call it "Inventory".
+
+![](http://bit.ly/2h2P8A6)
 
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
