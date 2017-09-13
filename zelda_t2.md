@@ -42,6 +42,9 @@ With the game running, mess around a bit. Try...
 
 If you want to know how to do the screen-shake effect, the red-ball collision effect, or the moving UI box, take a good look at the "Camera Container", "TUTORIAL_494FunBall", and "TUTORIAL_MessagePanel" objects in the hierarchy view, respectively.
 
+### Prepare Project for Version Control
+As a two-person project, P1 can benefit greatly from proper version control usage. Read and perform the ["Setting up version control" section from this tutorial](https://github.com/TBartl/EECS-494-Metroid-Tutorials/blob/master/01-ProjectSetup.md#setting-up-version-control), then come back.
+
 ### Create our Dungeon Scene
 1. Click the File -> New Scene menu item.
 2. Save the scene (ctrl-s) (do this often!)
