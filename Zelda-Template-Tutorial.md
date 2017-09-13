@@ -8,4 +8,4 @@ Obtain the template on Canvas in the "files" tab (p1 folder).
 5. [[Collectables|zelda_t5]]
 6. [[Basic UI and Game-State Feedback|zelda_t6]]
 7. [[Basic Audio|zelda_t7]]
-8. [[Basic Combat|zelda_t8]]
+8. [[Combat: Questions to Consider|zelda_t8]]
