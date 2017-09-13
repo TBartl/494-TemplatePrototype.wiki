@@ -7,4 +7,4 @@ Ask yourself--
 * Weapons in Zelda depend heavily on the direction Link is facing. Is there a way we can keep track of the direction the player last moved in?
 
 
-[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t7]] - [[Next Section|zelda_t9]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t7]]
