@@ -4,7 +4,7 @@ EECS 494 is the only game-development course at the University of Michigan. This
 2. Introduce entirely new game-dev concepts (design, analysis frameworks, playtesting) to students.
 3. Prepare students for a game-dev career.
 
-At the University of Michigan, we have three months to meet these objectives, whereas at MSU or lawrence tech, these objectives may be met over the course of several courses.
+At the University of Michigan, we have three months to meet these objectives, whereas at MSU or lawrence tech, these objectives may be met over several courses.
 
 Project 1 is dedicated to game-dev technology, removing any design considerations from the students.
 
