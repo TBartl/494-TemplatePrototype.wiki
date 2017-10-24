@@ -7,7 +7,7 @@ The P1 Zelda Template [may be obtained here](http://bit.ly/2zMoS5p). Click the d
 ![](http://bit.ly/2zL54ze)
 
 ### What is a unitypackage?
-Think of UnityPackages as convenient, re-usable, Unity-oriented zip files. These files package up assets from a unity project (scripts, audio files, art, scenes, prefabs, etc) and may be exported and imported into other projects. This is a great way to distribute code and assets.
+Think of UnityPackages as convenient, re-usable, Unity-oriented zip files. These files package up assets from a unity project (scripts, audio files, art, scenes, prefabs, etc) and may be exported and imported into other projects, providing a convenient way to distribute code and assets.
 
 ## Importing the Template Package
 Once the unitypackage finished downloading, double click the file to automatically launch Unity.
