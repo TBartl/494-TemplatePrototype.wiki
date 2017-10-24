@@ -6,7 +6,7 @@ EECS 494 is the only game-development course at the University of Michigan. This
 
 At the University of Michigan, we have three months to meet these objectives, whereas at MSU or lawrence tech, these objectives may be met over several courses.
 
-Project 1 is dedicated to game-dev technology, removing any design considerations from the students.
+Project 1 is dedicated to game-dev technology, relieving students of any design considerations.
 
 # History of P1
 Take a look at this image of Zelda's first dungeon.
