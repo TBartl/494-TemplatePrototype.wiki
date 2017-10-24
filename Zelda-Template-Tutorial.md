@@ -1,5 +1,5 @@
 ## Contents
-Obtain the template on Canvas in the "files" tab (p1 folder).
+Obtain the template [here](http://bit.ly/2zMoS5p).
 
 1. [[Why Use this Template?|zelda_t1]]
 2. [[Instantiating the Game World Into a Scene|zelda_t2]]
