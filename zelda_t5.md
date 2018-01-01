@@ -47,7 +47,7 @@ By splitting this "collection behavior" off into a separate component (rather th
 
 When our Player collides with the trigger box collider of the rupee, the OnTriggerEnter function gets called (but only if it is spelled exactly that way! Be wary of capitalization!).
 
-Notice that this code checks the tag of the object we collide with. Our rupees don't have a tag yet, so we'll need to create and assign a new tag to the rupee prefab.
+Line #11 checks to make sure that we collided with a rupee, and not something else. It attempts to verify the gameobject's identity by checking its "tag". Tags are simply a string that is associated with a game object, much like a name. Our rupees don't have a tag yet, so this collection code will not execute. To fix this, we'll need to create and assign a new tag to the rupee prefab.
 
 Highlight the rupee prefab, and give it a new tag--
 
