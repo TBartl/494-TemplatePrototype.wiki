@@ -1,5 +1,5 @@
 # New Components for Gameplay
-If you run the game, you'll see that, while it may look the part, it doesn't do much. In this section, we will give behavior to our GameObjects and world.
+If you run the game, you'll see that, while it may look the part, it doesn't do much. In this section, we will give behavior to our GameObjects and world via new, hand-coded components!
 
 # Player Behavior
 
