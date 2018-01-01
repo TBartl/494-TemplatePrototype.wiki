@@ -105,4 +105,6 @@ Nice!
 
 # In Conclusion...
 
+In this section we created a new player-avatar gameobject and set up our Main Camera to properly display the world. In the next section, we will breathe life into our player gameobject via new, custom-made components.
+
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t2]] - [[Next Section|zelda_t4]]
