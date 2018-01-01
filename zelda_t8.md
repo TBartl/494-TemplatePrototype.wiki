@@ -23,10 +23,32 @@ Three things are needed to run an animation using Mecanim-- an Animator Controll
 ![](http://bit.ly/2Cj1UrA)
 
 
-2. Right click in the project pane and click Create -> Animation Controller. Name this new asset "PlayerAnimationController". 
+2. Right click in the project pane and click Create -> Animation Controller. Name this new asset "PlayerAnimationController".
 
+3. Right click in the project pane, create a new folder titled "Animations", and click-drag your "PlayerAnimationController" asset into it.
 
-Animator
+4. Return to your Player Gameobject's Animator component. Note that it is missing an Animation Controller reference in its "Controller" field in the inspector. Click and drag your PlayerAnimationController asset into this space.
+
+5. Click "Window -> Animator" to open up the Animator view. This allows you to view and edit the state machine in your PlayerAnimationController asset. You should see the following--
+
+![](http://bit.ly/2CmwoJ9)
+
+What we see is a state machine without any edges, and only two nodes. If you have a middle mouse button, click and drag it to move around in this view. 
+
+Normally, a node corresponds to an animation clip, and this state machine decides which animation should be played next.  The "Entry" and "Any State" nodes are unique however. The "Entry" node is the initial node in the state machine.
+
+## Creating our animation clips
+
+1. Open up the Animation View by clicking "Window -> Animation". If the view isn't docked, click and drag the view's tab to dock it alongside the other tabs in your editor, like so--
+
+![](http://bit.ly/2CitqW6)
+
+2. With the Animation View open, select the Player gameobject.
+
+3. The Animation view should now show a message, along with a button prompting you to create an animation. Click it and name the animation file "run_down".
+
+![](http://bit.ly/2CjpwMB)
+
 Animator Controller
 
 Navigate to the rupee.png file at Assets/Resources/Zelda. Drag it into the scene view--
