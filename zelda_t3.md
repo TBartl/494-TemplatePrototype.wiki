@@ -2,7 +2,11 @@
 Now that the dungeon tiles have been generated, let's create a player GameObject so players can interact with the dungeon.
 
 ## Creating the GameObject.
-In your Hierarchy view, click Create -> Create Empty. Right click the new "GameObject" object in the hierarchy, and rename it "Player". Double click the "Player" GameObject in the hierarchy to focus on it in the Scene View. You should see...
+In your Hierarchy view, click Create -> Create Empty. This creates an empty gameobject with almost no components (all gameobjects must have a Transform component, so they can be somewhere, with some orientation and scale, in the scene).
+
+![](http://bit.ly/2zUa1ES)
+
+Right click the new "GameObject" object in the hierarchy, and rename it "Player". Double click the "Player" GameObject in the hierarchy to focus on it in the Scene View. You should see...
 
 ![](https://i.imgur.com/KdpiJMN.png)
 
