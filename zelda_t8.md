@@ -119,9 +119,27 @@ This blue bar shows us the "progress" of this animation. In the above image, the
 
 The active node in our state machine never changes because we haven't created any transitions. When the game begins, the state machine moves from the entry node into the run_down node and stays there forever-- as a result, Link runs forever. Let's create some transitions to fix this.
 
+![](http://bit.ly/2Ch6YfY)
 
 
-connected to the "entry" node, indicating that it will be the first animation clip the state machine runs.
+
+![](http://bit.ly/2Ck71rD)
+
+![](http://bit.ly/2CjBkyp)
+
+![](http://bit.ly/2CiDheF)
+
+![](http://bit.ly/2CiD37c)
+
+![](http://bit.ly/2CiGhHX)
+
+Since we're dealing with the transition into the walk_down animation, our condition should be "vertical_velocity less than 0".
+
+![](http://bit.ly/2ClbRF2)
+
+Click on the transition from "Any State" to "walk_right", and add a condition "horizontal_velocity greater than 0".
+
+![](http://bit.ly/2CkMGT1)
 
 # In Conclusion...
 
