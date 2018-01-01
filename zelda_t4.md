@@ -71,7 +71,7 @@ When you end the game, you'll lose the tweaks you made, so be sure to plug those
 
 ### Q: Why care about inspector fields / public variables?
 
-Game teams are typically comprised of more than just engineers, with designers, artists, producers, marketers, and musicians joining the fold. Designers in particular have a big impact on a game's content, as they are often in charge of tweaking numbers, creating levels, etc.
+Game teams are typically comprised of more than just engineers, with designers, artists, producers, marketers, and musicians playing a critical role. Designers in particular have a big impact on a game's content, as they are often in charge of tweaking numbers, creating levels, etc.
 
 Designers, however, typically aren't also programmers. On _The Sims 3_, if a designer wanted to tweak a number to balance the game (for instance, to make sims run faster or eat slower), the designer had to wait for an engineer to have free time, so they could change the value hardcoded into the game.
 
