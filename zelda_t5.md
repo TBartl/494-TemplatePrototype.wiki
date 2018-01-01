@@ -1,7 +1,5 @@
 # Collectables
 
-# In Conclusion...
-
 ## Collectables
 
 ### Rupee
