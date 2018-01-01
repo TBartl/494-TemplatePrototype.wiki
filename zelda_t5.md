@@ -39,7 +39,9 @@ When the player touches a rupee, we would like to do two things.
 1. Increment a variable keeping track of our rupee count.
 2. Destroy the rupee object we just "collected".
 
-We'll need to use code to respond to collisions. Create a new component on the Player gameobject. Call it "Collector". This component will allow gameobjects to detect and collect collectables like rupees. By splitting this off into a separate script (rather than placing the logic into the ArrowKeyMovement component), we gain flexibility-- we could create enemies that collect things if we wanted to, simply by giving the enemy the Collector component!
+We'll need to use code to respond to collisions. Create a new component on the Player gameobject. Call it "Collector". This component will allow gameobjects to detect and collect collectables like rupees. 
+
+By splitting this "collection behavior" off into a separate component (rather than placing the logic into the ArrowKeyMovement component), we gain flexibility. If our game-design ever called for enemies to be able to collect rupees, we could make this possible simply by adding the Collector component to an enemy prefab!
 
 ![](http://bit.ly/2h2JIVB)
 
