@@ -29,7 +29,7 @@ If we toggle 2D mode off in our scene view, something odd happens...
 
 ![](https://i.imgur.com/KCDnNOJ.png)
 
-Link has fallen behind a block tile! This is happening because the block and player gameobject are at the same z-value, and Unity has no idea which one is more important-- we can tell Unity how we want to layer sprites via the SpriteRenderer Component's "Order in Layer" property. Set it to 1 on the Player GameObject.
+Link has fallen behind a block tile! This is happening because the block and player gameobject are at the same z-position in the scene, and Unity has no idea which one should be in front. This is a classic problem in computer graphics called ["Z-Fighting"](https://www.wikiwand.com/en/Z-fighting). We can tell Unity how we want to order sprites via the SpriteRenderer Component's "Order in Layer" property. Set it to 1 on the Player GameObject.
 
 ![](https://i.imgur.com/xcy1G17.png)
 
