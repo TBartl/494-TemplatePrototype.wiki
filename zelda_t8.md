@@ -199,5 +199,6 @@ With this change, Link should now stop animating if no arrow keys are pressed do
 
 # In Conclusion...
 
+In this section, we implemented two of Link's four (three with a trick) animations via Mecanim. Mecanim, at its heart, is simply a way of triggering animations with a state machine. In the next section, you'll receive some tips on how to implement combat.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
