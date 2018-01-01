@@ -11,13 +11,23 @@ Using Time.time, the modulo operator, and a public List<Sprite>, it is possible 
 Using mathematic visualization tools such as Wolfram Alpha, Mathematics, etc, design equations that provide the curves and movement you need. Nearly everything in the indie game _Freedom Planet_, [including bosses](https://www.youtube.com/watch?v=5uaLfRCUooQ), was laboriously implemented this way.
 
 **Smart Approach: Use Unity's built-in Mecanim Animation System**
-Unity provides a built-in tool for producing animations. Not only that, but _**any property in unity may be animated, not just positions, rotations, etc**_. This is the approach we will be using in this section.
+Unity provides a built-in tool for producing animations. Not only that, but _any property in unity may be animated, not just positions, rotations, etc_. This is the approach we will be using in this section.
 
 Our goal is to use Mecanim to vary the Player Gameobject's sprite such that it looks like Link is walking.
 
-# Mecanim: The Animator View
+# Mecanim
+
+Three things are needed to run an animation using Mecanim-- an Animator Controller Asset (which is essentially a state machine), animation clip data (which serve as the nodes in the state machine), and an Animator Component (which drives the state machine during gameplay). We will use all three to implement our animations below.
+
+1. Add an "Animator" component to your Player Gameobject.
+![](http://bit.ly/2Cj1UrA)
 
 
+2. Right click in the project pane and click Create -> Animation Controller. Name this new asset "PlayerAnimationController". 
+
+
+Animator
+Animator Controller
 
 Navigate to the rupee.png file at Assets/Resources/Zelda. Drag it into the scene view--
 
