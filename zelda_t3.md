@@ -14,8 +14,8 @@ Erm...nothing.
 
 If you look in the inspector, you'll see that the only component the Player GameObject has is a "Transform" component. There's no component related to rendering / visualization, so we wouldn't expect it to have any visuals!
 
-1. Add a SpriteRenderer component
-2. In the Sprite Renderer component (within the inspector), find the "Sprite" field, and click the little circle across from it.
+1. Add a SpriteRenderer component.
+2. The SpriteRenderer component, by default, has no idea what to draw. In the Sprite Renderer component (within the inspector), find the "Sprite" field, and click the little circle across from it.
 
 ![](https://i.imgur.com/kVSq3n8.png)
 
