@@ -1,6 +1,4 @@
-# Collectables
-
-## Collectables
+# Reacting to Collisions: Collectables
 
 ### Rupee
 
