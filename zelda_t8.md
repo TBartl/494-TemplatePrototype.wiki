@@ -12,7 +12,7 @@ Using curve visualization tools such as Wolfram Alpha, Mathematica, etc, design 
 
 **Smart Approach: Use Unity's built-in Mecanim Animation System**
 
-Unity provides a built-in tool for producing animations. Not only that, but _any property in unity may be animated, not just positions, rotations, etc_. This is the approach we will be using in this section.
+Unity provides a built-in state machine tool for producing and triggering animations. Not only that, but _any property in unity may be animated, not just positions, rotations, sprites, etc_. This is the approach we will be exploring in this section.
 
 Our goal is to use Mecanim to vary the Player Gameobject's sprite such that it looks like Link is walking.
 
