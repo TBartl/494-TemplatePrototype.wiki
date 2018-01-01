@@ -75,7 +75,7 @@ Game teams are typically comprised of more than just engineers, with designers, 
 
 Designers, however, typically aren't also programmers. On _The Sims 3_, if a designer wanted to tweak a number to balance the game (for instance, to make sims run faster or eat slower), the designer had to wait for an engineer to have free time, so they could change the value hardcoded into the game.
 
-By Creating public members, thereby creating tweakable component fields in the inspector, **_these numbers become available to non-engineering team members_**
+By Creating public members (thereby creating changable component fields in the inspector) **_the game becomes more and more editable to non-engineering team members!_**
 
 Additionally, as your game gets larger, compilation delays between code edits will increase, slowing development down. Public members allow you to experiment without different values without recompiling and losing precious time.
 
