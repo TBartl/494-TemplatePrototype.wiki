@@ -79,6 +79,9 @@ Lines 13-15 print a warning message if someone tries to use a Collector componen
 
 Lines 24-25 check to make sure we have an inventory, and if so, we add a rupee to it.
 
-In order to verify that our rupees are piling up as we collect them, we could either print the value of inventory.GetRupees() to the console (via [Debug.Log](https://docs.unity3d.com/ScriptReference/Debug.Log.html)), or we could create an in-game UI element to track it. We'll do the latter in the next part.
+# In Conclusion...
+In this section, we used basic trigger-based collisions to implement a rupee-collection mechanic.
+
+In order to verify that our rupees are piling up as we collect them, we could either print the value of inventory.GetRupees() to the console (via [Debug.Log](https://docs.unity3d.com/ScriptReference/Debug.Log.html)), or we could create an in-game UI element to track it. We'll do the latter in the next section.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
