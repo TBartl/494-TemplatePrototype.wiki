@@ -70,6 +70,7 @@ In the hierarchy, you can see that...
 1. There are many of these tile objects
 2. They are organized into rooms
 3. They are ALL instances of a generic Tile_NONE prefab (click "Prefab -> Select" in the Inspector view to see this).
+
 ![](http://bit.ly/2x1hXE7)
 
 # In Conclusion...
