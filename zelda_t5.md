@@ -20,6 +20,19 @@ We'll eventually want to place many rupees (or spawn them from defeated enemies)
 
 ![](http://bit.ly/2h2RmiD)
 
+### Q: Why give rupees a _box_ collider?
+
+You may have noticed that the green box collider lines that appear when you highlight a rupee gameobject don't exactly fit the object's shape very well. The green lines show that, for the purposes of all collision-detection in our game, a rupee is actually the shape of a rectangular prism. If we turned gravity back on and gave them a Rigidbody component, we could stack the rupees despite their sharp shape.
+
+This is done because
+1. Players won't notice the inaccurate collisions on rupee collection.
+2. Box colliders are computationally efficient.
+3. Box colliders are very dev-time efficient (we can usually just add the component and call it a day).
+
+Depending on your game mechanics and design, you may decide you would prefer a [Sphere Collider](https://docs.unity3d.com/Manual/class-SphereCollider.html) (such that the object will be able to roll around), or perhaps you need the accuracy afforded to you via a [Mesh Collider](https://docs.unity3d.com/Manual/class-MeshCollider.html) or [Polygon Collider](https://docs.unity3d.com/Manual/class-PolygonCollider2D.html).
+
+Depending on what kind of physical interactions your game design calls for, you have many options to consider and experiment with.
+
 ## Responding to Collisions
 
 When the player touches a rupee, we would like to do two things.
