@@ -34,7 +34,7 @@ Switch back to the Unity Editor and wait for the new component to compile. If th
 
 ![](http://bit.ly/2vPPceR)
 
-There are several problems with out movement.
+Our goal is to authentically re-create _The Legend of Zelda_. If you've played the game, you'll notice there are several problems with out movement.
 
 ### The Player should not be able to move diagonally!
 
