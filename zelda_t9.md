@@ -9,4 +9,4 @@ Ask yourself--
 * What is the difference between an inventory-based rupee-counter, and a health / heart counter?
 
 
-[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t7]]
+[[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t8]]
