@@ -173,7 +173,7 @@ This is happening because, at the moment, Unity thinks our transitions should no
 
 ![](http://bit.ly/2CiJPd2)
 
-Click and drag the blue handles on above the bar such that the there is no more blue transition slope, like so--
+Click and drag the blue handles above the bar such that the there is no more blue transition slope, like so--
 
 ![](http://bit.ly/2CkhSSh)
 
