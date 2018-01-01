@@ -16,7 +16,7 @@ Click on the Canvas gameobject in the hierarchy view, and change its Canvas Scal
 
 ![](http://bit.ly/2h2E31O)
 
-This will prevent the UI elements from changing size if the resolution of the game changes.
+This will prevent the UI elements from changing size if the resolution of the game changes (which happens when you leave the editor and play via desktop executable or mobile app).
 
 Right click on the ScorePanel gameobject in the hierarchy view. Click UI -> Text.
 
