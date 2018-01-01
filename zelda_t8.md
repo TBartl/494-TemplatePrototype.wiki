@@ -1,6 +1,6 @@
 # Animation
 
-Animation may be implemented in a variety of ways in Unity. Here are a few ideas--
+Animation may be implemented in a variety of ways in Unity. Here are a few approaches--
 
 **Basic Approach: Sprite List**
 
