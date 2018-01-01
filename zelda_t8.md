@@ -3,12 +3,15 @@
 Animation may be implemented in a variety of ways in Unity. Here are a few ideas--
 
 **Basic: Sprite List**
+
 Using Time.time, the modulo operator, and a public List<Sprite>, it is possible to simply place several consecutive images (Sprites) into a list and swap them into the SpriteRenderer using SpriteRenderer.sprite.
 
 **Laborious: Self-Designed Mathematical Expressions**
+
 Using mathematic visualization tools such as Wolfram Alpha, Mathematics, etc, design equations that provide the curves and movement you need. Nearly everything in the indie game _Freedom Planet_, [including bosses](https://www.youtube.com/watch?v=5uaLfRCUooQ), was laboriously implemented this way.
 
 **Smart: Use Unity's built-in MecAnim System**
+
 
 ### Rupee
 
