@@ -43,11 +43,45 @@ Normally, a node corresponds to an animation clip, and this state machine decide
 
 ![](http://bit.ly/2CitqW6)
 
-2. With the Animation View open, select the Player gameobject.
+2. With the Animation View open, select the Player gameobject in the hierarchy pane.
 
 3. The Animation view should now show a message, along with a button prompting you to create an animation. Click it and name the animation file "run_down".
 
 ![](http://bit.ly/2CjpwMB)
+
+4. Click the red button in the Animation View to begin recording the changes you make to the player gameobject.
+
+![](http://bit.ly/2CkXYqo)
+
+5. Click the timeline bar and drag it to frame #5.
+
+![](http://bit.ly/2Ck07Tf)
+
+6. Change the Player Gameobject's SpriteRenderer's sprite field from link_sprites_0 to link_sprites_12.
+
+![](http://bit.ly/2CkyyJt)
+
+If you look back at the animation view, you should see that something has changed! You should see sprites on the timeline, like so--
+
+![](http://bit.ly/2Cixkye)
+
+These sprites indicate what's called a "Keyframe". You created one when you changed the gameobject's sprite while the red "record" button was on.
+
+7. Drag the timeline bar to frame #10.
+
+![](http://bit.ly/2CjuB7U)
+
+8. Change the gameobject's sprite back to link_sprites_0. Your animation timeline should now look like this.
+
+![](http://bit.ly/2CjiTtF)
+
+9. Turn off the red record button by clicking it again.
+
+10. Click the "play" button in the animation view.
+
+![](http://bit.ly/2ClwXD2)
+
+If all went well, you should see Link performing a "walking downward" animation if you look in the game view.
 
 Animator Controller
 
