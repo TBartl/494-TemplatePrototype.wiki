@@ -89,86 +89,41 @@ Our first animation clip is now complete! This clip can now be dragged into your
 
 ## Animation Clip #2: Walking Eastward
 
+1. In the Animation View, click "run_down -> Create New Clip...". Call the new clip "run_right".
+
+![](http://bit.ly/2CiBdDr)
+
+2. Click the red record button, and change the player gameobject's sprite to link_sprites_15
+
+3. Drag the timeline bar to frame #5, and change the player gameobject's sprite to link_sprites_3.
+
+4. Drag the timeline bar to frame #10 and change the player gameobject's sprite to link_sprites_15.
+
+5. Turn off the red record button and click play to verify the animation looks good (note: you may change the "samples" field in the animation view to adjust the speed of playback).
+
+![](http://bit.ly/2ClAUaQ)
+
+## Finishing the Player Gameobject's Animation State Machine
+
+With two of our four animations finished (two of three if you notice a neat trick), we can move on to configuring our state machine (you should be able to create the other animations using the same process).
+
+1. Open the animator window and drag both walk_down and walk_right animations into it. You may find that the two new clips are already present--
+
+![](http://bit.ly/2Cjgdwi)
+
+The orange node is called the "active" node. Put differently, the orange node represents the animation that is currently running. If you play the game, you should notice Link running. If you look at the Animator window while the game is being played, you'll see a curious blue bar...
+
+![](http://bit.ly/2CiCvyh)
+
+This blue bar shows us the "progress" of this animation. In the above image, the animation is a little over half way completed. When the bar fills, the animation simply repeats ad infinitum. We don't really want that.
+
+The active node in our state machine never changes because we haven't created any transitions. When the game begins, the state machine moves from the entry node into the run_down node and stays there forever-- as a result, Link runs forever. Let's create some transitions to fix this.
 
 
-Animator Controller
 
-Navigate to the rupee.png file at Assets/Resources/Zelda. Drag it into the scene view--
-
-![](http://bit.ly/2h2CNMd)
-
-We would like the rupee to be collidable (so we can collect it!) If the rupee is going to collide with our player, we need to give the rupee a collider! Click on the rupee, and give it a box-collider component.
-
-We want to detect collisions with the rupee, but we don't actually want the rupee to impede the player's movement, even for a second! To turn off physical collisions, while keeping the collision-detection, click the IsTrigger check box on the Rupee's Box Collider component--
-
-![](http://bit.ly/2h1NxKA)
-
-We'll eventually want to place many rupees (or spawn them from defeated enemies), so create a rupee prefab by dragging the rupee gameobject from the hierarchy view to the project view. Place a few more rupees around.
-
-![](http://bit.ly/2h2RmiD)
-
-### Q: Why give rupees a _box_ collider?
-
-You may have noticed that the green box collider lines that appear when you highlight a rupee gameobject don't exactly fit the object's shape very well. The green lines show that, for the purposes of all collision-detection in our game, a rupee is actually the shape of a rectangular prism. If we turned gravity back on and gave them a Rigidbody component, we could stack the rupees despite their sharp shape.
-
-This is done because
-1. Players won't notice the inaccurate collisions on rupee collection.
-2. Box colliders are computationally efficient.
-3. Box colliders are very dev-time efficient (we can usually just add the component and call it a day).
-
-Depending on your game mechanics and design, you may decide you would prefer a [Sphere Collider](https://docs.unity3d.com/Manual/class-SphereCollider.html) (such that the object will be able to roll around), or perhaps you need the accuracy afforded to you via a [Mesh Collider](https://docs.unity3d.com/Manual/class-MeshCollider.html) or [Polygon Collider](https://docs.unity3d.com/Manual/class-PolygonCollider2D.html).
-
-Depending on what kind of physical interactions your game design calls for, you have many options to consider and experiment with.
-
-## Responding to Collisions
-
-When the player touches a rupee, we would like to do two things.
-1. Increment a variable keeping track of our rupee count.
-2. Destroy the rupee object we just "collected".
-
-We'll need to use code to respond to collisions. Create a new component on the Player gameobject. Call it "Collector". This component will allow gameobjects to detect and collect collectables like rupees. 
-
-By splitting this "collection behavior" off into a separate component (rather than placing the logic into the ArrowKeyMovement component), we gain flexibility. If our game-design ever called for enemies to be able to collect rupees, we could make this possible simply by adding the Collector component to an enemy prefab!
-
-![](http://bit.ly/2h2JIVB)
-
-When our Player collides with the trigger box collider of the rupee, the OnTriggerEnter function gets called (but only if it is spelled exactly that way! Be wary of capitalization!).
-
-Line #11 checks to make sure that we collided with a rupee, and not something else. It attempts to verify the gameobject's identity by checking its "tag". Tags are simply a string that is associated with a game object, much like a name. Our rupees don't have a tag yet, so this collection code will not execute. To fix this, we'll need to create and assign a new tag to the rupee prefab.
-
-Highlight the rupee prefab, and give it a new tag--
-
-![](http://bit.ly/2h2Idqr)
-
-After creating the "rupee" tag, you will need to return to the rupee prefab to actually assign it--
-
-![](http://bit.ly/2h2J6iL)
-
-Test the game and verify you can collect the rupees and see the debug messages.
-
-## Storing the data
-
-At the moment, we're sending debug messages when we collect a rupee. Ideally, we want to increment a counter, so we can track how many we have picked up!
-
-Let's create a new component to keep track of things our player is carrying! Add a new component to the Player gameobject. call it "Inventory".
-
-![](http://bit.ly/2h2P8A6)
-
-This component will allow any gameobject to hold and track the number of rupees it has. Let's revise the Collector component so that it uses the Player's Inventory component to track collected rupees.
-
-![](http://bit.ly/2h2K9PJ)
-
-Line 7 adds an Inventory variable so we can store a reference to this gameobject's inventory.
-
-Line 12 tries to grab a reference to this gameobject's inventory, if possible, when the gameobject is spawned.
-
-Lines 13-15 print a warning message if someone tries to use a Collector component without also having an inventory component.
-
-Lines 24-25 check to make sure we have an inventory, and if so, we add a rupee to it.
+connected to the "entry" node, indicating that it will be the first animation clip the state machine runs.
 
 # In Conclusion...
-In this section, we used basic trigger-based collisions to implement a rupee-collection mechanic.
 
-In order to verify that our rupees are piling up as we collect them, we could either print the value of inventory.GetRupees() to the console (via [Debug.Log](https://docs.unity3d.com/ScriptReference/Debug.Log.html)), or we could create an in-game UI element to track it. We'll do the latter in the next section.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
