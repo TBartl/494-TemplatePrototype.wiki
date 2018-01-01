@@ -141,6 +141,46 @@ Click on the transition from "Any State" to "walk_right", and add a condition "h
 
 ![](http://bit.ly/2CkMGT1)
 
+### Getting Player Input to the Animator
+
+The "parameters" we added to the state machine won't be the right value unless we create a new component to sync them with the player's input. Add a new component to your Player gameobject, called "InputToAnimator"--
+
+![](http://bit.ly/2CkMGT1)
+
+### Removing the Animation Lag
+
+If you play the game now you'll notice that yes, the player does change animations when different arrow keys are pressed, but there's a nasty lag to this that makes the game feel sluggish to play.
+
+This is happening because, at the moment, Unity thinks our transitions should not occur until the current animation has completed. This could delay a transition for 1-9 frames, which players can feel. Let's fix this.
+
+1. In the animator view, click the "Any State" -> "walk_down" transition. In the inspector, you'll see a blue horizontal bar like this--
+
+![](http://bit.ly/2CiJPd2)
+
+Click and drag the blue handles on above the bar such that the there is no more blue transition slope, like so--
+
+![](http://bit.ly/2CkhSSh)
+
+2. Do the same for the "Any State" -> "walk_right" transition.
+
+If you play the game now, you'll notice that the transitions are much faster, but that Link no longer continues his walking animation. We can easily address this.
+
+3. In the inspector for the transitions, uncheck the "Can Transition to Self" check box under settings--
+
+![](http://bit.ly/2CiMjbz)
+
+### Stop Link from constantly walking
+
+The only thing missing now is an idle state. Games with richer animations would have created explicit idle "animations" and nodes in the state machine. Since our animations are so simple, we will fake an idle "animation" by simply slowing down the playback of the running animations if the gameobject isn't moving.
+
+1. Edit the InputToAnimator component with these additional lines--
+
+![](http://bit.ly/2CkQ8wX)
+
+With this change, Link should now stop animating if no arrow keys are pressed down. As soon as arrow keys are pressed, Link begins playing the proper animation--
+
+![](http://bit.ly/2CjslgO)
+
 # In Conclusion...
 
 
