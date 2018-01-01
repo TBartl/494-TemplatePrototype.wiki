@@ -133,11 +133,11 @@ The active node in our state machine never changes because we haven't created an
 
 ![](http://bit.ly/2CiGhHX)
 
-Since we're dealing with the transition into the walk_down animation, our condition should be "vertical_velocity less than 0".
+Since we're dealing with the transition into the walk_down animation, our condition should be "vertical_input less than 0".
 
 ![](http://bit.ly/2ClbRF2)
 
-Click on the transition from "Any State" to "walk_right", and add a condition "horizontal_velocity greater than 0".
+Click on the transition from "Any State" to "walk_right", and add a condition "horizontal_input greater than 0".
 
 ![](http://bit.ly/2CkMGT1)
 
