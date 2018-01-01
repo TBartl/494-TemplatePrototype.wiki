@@ -74,6 +74,6 @@ In the hierarchy, you can see that...
 ![](http://bit.ly/2x1hXE7)
 
 # In Conclusion...
-What used to take students days, the splitting of a dungeon .PNG into tile gameobjects, has taken us less than 30 minutes. In the next part we will create a Player GameObject to inhabit this new world.
+What used to take students days-- the splitting of a dungeon .PNG into tile gameobjects-- has taken us less than 30 minutes. In the next part we will create a Player GameObject to inhabit this new world.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t1]] - [[Next Section|zelda_t3]]
