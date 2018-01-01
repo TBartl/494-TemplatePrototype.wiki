@@ -134,7 +134,6 @@ If collisions still don't work, check to ensure that Link is on the same Z-value
  
 
 # In Conclusion...
-In this part, we've created a player avatar object, programmed it to move, and built collisions into the world!
-
+In this section, we've programmed our player-avatar gameobject to move in response to arrow keys, and to collide with particular tiles in the world! This won't keep our players engaged for long, so in the next section we'll implement collectibles.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t3]] - [[Next Section|zelda_t5]]
