@@ -2,18 +2,22 @@
 
 Animation may be implemented in a variety of ways in Unity. Here are a few ideas--
 
-**Basic: Sprite List**
+**Basic Approach: Sprite List**
 
 Using Time.time, the modulo operator, and a public List<Sprite>, it is possible to simply place several consecutive images (Sprites) into a list and swap them into the SpriteRenderer using SpriteRenderer.sprite.
 
-**Laborious: Self-Designed Mathematical Expressions**
+**Laborious Approach: Self-Designed Mathematical Expressions**
 
 Using mathematic visualization tools such as Wolfram Alpha, Mathematics, etc, design equations that provide the curves and movement you need. Nearly everything in the indie game _Freedom Planet_, [including bosses](https://www.youtube.com/watch?v=5uaLfRCUooQ), was laboriously implemented this way.
 
-**Smart: Use Unity's built-in MecAnim System**
+**Smart Approach: Use Unity's built-in Mecanim Animation System**
+Unity provides a built-in tool for producing animations. Not only that, but _**any property in unity may be animated, not just positions, rotations, etc**_. This is the approach we will be using in this section.
+
+Our goal is to use Mecanim to vary the Player Gameobject's sprite such that it looks like Link is walking.
+
+# Mecanim: The Animator View
 
 
-### Rupee
 
 Navigate to the rupee.png file at Assets/Resources/Zelda. Drag it into the scene view--
 
