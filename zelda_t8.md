@@ -119,31 +119,47 @@ This blue bar shows us the "progress" of this animation. In the above image, the
 
 The active node in our state machine never changes because we haven't created any transitions. When the game begins, the state machine moves from the entry node into the run_down node and stays there forever-- as a result, Link runs forever. Let's create some transitions to fix this.
 
-![](http://bit.ly/2Ch6YfY)
-
-
-
-![](http://bit.ly/2Ck71rD)
-
-![](http://bit.ly/2CjBkyp)
+2. Right click on the "Any State" node, and select "Make Transition".
 
 ![](http://bit.ly/2CiDheF)
 
+3. Click on the "walk_down" node to create an "Any State" -> "walk_down" transition.
+
+4. Create an "Any State" -> "walk_right" transition as well. The state machine should now look like this--
+
 ![](http://bit.ly/2CiD37c)
+
+If you click on one of the transitions, you should notice a "conditions" box in the inspector. These conditions control whether or not the transition occurs. In order to create some conditions, we'll need to introduce some "parameters" to this state machine.
 
 ![](http://bit.ly/2CiGhHX)
 
-Since we're dealing with the transition into the walk_down animation, our condition should be "vertical_input less than 0".
+5. On the left side of the Animator View, click the "parameters" button.
+
+![](http://bit.ly/2Ch6YfY)
+
+6. Click the "+" button, and add two float parameters. Name one "horizontal_input", and the other "vertical_input".
+
+![](http://bit.ly/2Ck71rD)
+
+The parameters list should look like this--
+
+![](http://bit.ly/2CjBkyp)
+
+Now that we have some parameters, we can create the conditions we need on our transitions.
+
+7. Return to the "Any State" -> "walk_down" transition by clicking on it, then find the conditions box again in the inspector. 
+
+8. Since we're dealing with the transition into the walk_down animation, add the condition"vertical_input less than 0".
 
 ![](http://bit.ly/2ClbRF2)
 
-Click on the transition from "Any State" to "walk_right", and add a condition "horizontal_input greater than 0".
+9. Click on the "Any State" -> "walk_right" transition and add a condition "horizontal_input greater than 0".
 
-![](http://bit.ly/2CkMGT1)
+
 
 ### Getting Player Input to the Animator
 
-The "parameters" we added to the state machine won't be the right value unless we create a new component to sync them with the player's input. Add a new component to your Player gameobject, called "InputToAnimator"--
+The "parameters" we added to the state machine won't have actual input values unless we create a new component to sync them with the player's input. Add a new component to your Player gameobject, called "InputToAnimator"--
 
 ![](http://bit.ly/2CkMGT1)
 
