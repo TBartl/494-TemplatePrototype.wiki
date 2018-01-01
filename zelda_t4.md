@@ -69,6 +69,16 @@ Notice that, as shown in the gif above, you may tweak your movement speed at run
 
 When you end the game, you'll lose the tweaks you made, so be sure to plug those changes back in, then save your scene.
 
+### Q: Why care about inspector fields / public variables?
+
+Game teams are typically comprised of more than just engineers, with designers, artists, producers, marketers, and musicians joining the fold. Designers in particular have a big impact on a game's content, as they are often in charge of tweaking numbers, creating levels, etc.
+
+Designers, however, typically aren't also programmers. On _The Sims 3_, if a designer wanted to tweak a number to balance the game (for instance, to make sims run faster or eat slower), the designer had to wait for an engineer to have free time, so they could change the value hardcoded into the game.
+
+By Creating public members, thereby creating tweakable component fields in the inspector, **_these numbers become available to non-engineering team members_**
+
+Additionally, as your game gets larger, compilation delays between code edits will increase, slowing development down. Public members allow you to experiment without different values without recompiling and losing precious time.
+
 # Environment Behavior
 
 With out Player gameobject now moving about, a problem has become painfully clear--
