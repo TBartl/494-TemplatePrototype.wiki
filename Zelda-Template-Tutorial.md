@@ -8,5 +8,5 @@ Obtain the template [here](http://bit.ly/2zMoS5p).
 5. [[Reacting to Collisions: Collectables|zelda_t5]]
 6. [[Basic UI and Game-State Feedback|zelda_t6]]
 7. [[Basic Audio|zelda_t7]]
-8. [[Animation|zelda_t7]]
-9. [[Combat: Questions to Consider|zelda_t8]]
+8. [[Animation|zelda_t8]]
+9. [[Combat: Questions to Consider|zelda_t9]]
