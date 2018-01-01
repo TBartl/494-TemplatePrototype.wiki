@@ -1,6 +1,6 @@
-# Combat: Questions to Consider
+# Epilogue: Questions to Consider
 
-Combat plays a substantial role in The Legend of Zelda. How might it be implemented?
+You will need to implement combat and other
 
 Ask yourself--
 * You've seen lava-ball objects get instantiated in the Volcano Demo in class (via GameObject.Instantiate). What's the difference between a lava ball and a sword? What's the difference between a lava ball and a boomerang?
