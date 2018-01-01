@@ -37,7 +37,7 @@ What we see is a state machine without any edges, and only two nodes. If you hav
 
 Normally, a node corresponds to an animation clip, and this state machine decides which animation should be played next.  The "Entry" and "Any State" nodes are unique however. The "Entry" node is the initial node in the state machine.
 
-## Creating our animation clips
+## Animation Clip #1: Walking Downward
 
 1. Open up the Animation View by clicking "Window -> Animation". If the view isn't docked, click and drag the view's tab to dock it alongside the other tabs in your editor, like so--
 
@@ -82,6 +82,14 @@ These sprites indicate what's called a "Keyframe". You created one when you chan
 ![](http://bit.ly/2ClwXD2)
 
 If all went well, you should see Link performing a "walking downward" animation if you look in the game view.
+
+![](http://bit.ly/2Cjrb4N)
+
+Our first animation clip is now complete! This clip can now be dragged into your Animator View to create a new node for our state machine. Before we do that however, let's make one more animation clip.
+
+## Animation Clip #2: Walking Eastward
+
+
 
 Animator Controller
 
