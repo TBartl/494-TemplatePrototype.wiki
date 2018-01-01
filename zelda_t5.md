@@ -72,10 +72,13 @@ This component will allow any gameobject to hold and track the number of rupees 
 ![](http://bit.ly/2h2K9PJ)
 
 Line 7 adds an Inventory variable so we can store a reference to this gameobject's inventory.
+
 Line 12 tries to grab a reference to this gameobject's inventory, if possible, when the gameobject is spawned.
+
 Lines 13-15 print a warning message if someone tries to use a Collector component without also having an inventory component.
+
 Lines 24-25 check to make sure we have an inventory, and if so, we add a rupee to it.
 
-In order to verify that our rupees are piling up as we collect them, we could either print the value of inventory.GetRupees() to the console, or we could create a UI element. We'll do the latter in the next part.
+In order to verify that our rupees are piling up as we collect them, we could either print the value of inventory.GetRupees() to the console (via [Debug.Log](https://docs.unity3d.com/ScriptReference/Debug.Log.html)), or we could create an in-game UI element to track it. We'll do the latter in the next part.
 
 [[Contents|Zelda Template Tutorial]] - [[Previous Section|zelda_t4]] - [[Next Section|zelda_t6]]
