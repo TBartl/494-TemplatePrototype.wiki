@@ -4,7 +4,7 @@ Animation may be implemented in a variety of ways in Unity. Here are a few appro
 
 **Basic Approach: Sprite List**
 
-Using Time.time, the modulo operator, and a public List<Sprite>, it is possible to simply place several consecutive images (Sprites) into a list and swap them into the SpriteRenderer using SpriteRenderer.sprite.
+Using Time.time, the modulo operator, and a public List<Sprite>, it is possible to simply place several consecutive images (Sprites) into a list<Sprite> and swap them into the SpriteRenderer over time using SpriteRenderer.sprite.
 
 **Laborious Approach: Self-Designed Mathematical Expressions**
 
