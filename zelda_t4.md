@@ -26,7 +26,7 @@ Create a new component called "ArrowKeyMovement" (click "Add Component" in the i
 
 ![](http://bit.ly/2vQbPAd)
 
-Re-type (yes, do it) the code below, reading the comments.
+Type in the code below, reading the comments.
 
 ![](http://bit.ly/2vQaZ6m)
 
