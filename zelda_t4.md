@@ -77,7 +77,7 @@ Designers, however, typically aren't also programmers. On _The Sims 3_, if a des
 
 By Creating public members (thereby creating changable component fields in the inspector) **_the game becomes more and more editable to non-engineering team members!_**
 
-Additionally, as your game gets larger, compilation delays between code edits will increase, slowing development down. Public members allow you to experiment without different values without recompiling and losing precious time.
+Additionally, as your game gets larger, compilation delays between code edits will increase, slowing development down. Public members allow you to experiment with the game without recompiling and losing precious time.
 
 # Environment Behavior
 
