@@ -22,7 +22,7 @@ Disable the "Use Gravity" field in the inspector to prevent the Player GameObjec
 
 If we want our Player gameobject to move in response to our key-presses, we'll need to create a new component to do so.
 
-Create a new component called "ArrowKeyMovement" (click "Add Component" in the inspector, then click "New Script"). Find the script in either the inspector, or the Project view, and double-click it to launch MonoDevelop. If you're using a Windows-based machine, we strongly urge you to consider [integrating Visual Studio with Unity](https://docs.unity3d.com/Manual/VisualStudioIntegration.html).
+Create a new component called "ArrowKeyMovement" (click "Add Component" in the inspector, then click "New Script"). Find the script in either the inspector, or the Project view, and double-click it to launch MonoDevelop. If you're using a Windows-based machine, we strongly urge you to consider [integrating Visual Studio with Unity](https://docs.unity3d.com/Manual/VisualStudioIntegration.html), and using it instead.
 
 ![](http://bit.ly/2vQbPAd)
 
