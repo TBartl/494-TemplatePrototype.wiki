@@ -12,7 +12,8 @@ To get the movement started, give our Player GameObject a Rigidbody component. R
 
 ![](http://bit.ly/2vPAeFK)
 
-Our Player GameObject now has physics!
+Our Player GameObject now has physics! The Player Gameobject has gravity!
+
 The Rigidbody component is a popular component that gives a GameObject physical properties, such as mass, velocity, acceleration, drag, and the possibility of collision-detection. [Study up on this powerful component.](https://docs.unity3d.com/Manual/class-Rigidbody.html)
 
 Disable the "Use Gravity" field in the inspector to prevent the Player GameObject from falling off the screen. 
