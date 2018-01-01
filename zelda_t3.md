@@ -43,7 +43,9 @@ If you run the game, there's a chance you'll see this...
 
 ![](http://bit.ly/2vOCHjO)
 
-The weird horizon-like background is Unity's default Skybox. Let's change it to an annoying red instead. On the Camera GameObject, set the "Clear Flags" field to "Solid Color", then change the Background field to be red.
+The weird horizon-like background is Unity's default Skybox. Ideally, players should never see the skybox, as the camera should remain looking exclusively at the dungeon and its tiles. Let's change the skybox to an annoying red instead, such that if we see it, we'll know there's a bug. 
+
+On the Camera GameObject, set the "Clear Flags" field to "Solid Color", then change the "Background" field to red.
 
 ![](http://bit.ly/2vOETbg)
 
