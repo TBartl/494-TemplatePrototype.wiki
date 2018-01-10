@@ -1,5 +1,5 @@
 ## Contents
-Obtain the template [here](http://bit.ly/2zMoS5p).
+Obtain the template [here]().
 
 1. [[Why Use this Template?|zelda_t1]]
 2. [[Instantiating the Game World Into a Scene|zelda_t2]]
