@@ -2,7 +2,7 @@
 In this tutorial, we will use the template to generate our game world quickly.
 
 ## Obtaining the Template
-The P1 Zelda Template [may be obtained here](http://bit.ly/2zMoS5p). Click the download button in the corner of the page 
+The P1 Zelda Template may be obtained by visiting canvas and going to Files -> p1. Click the download button in the corner of the page 
 
 ![](http://bit.ly/2zL54ze)
 
