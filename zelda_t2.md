@@ -2,9 +2,7 @@
 In this tutorial, we will use the template to generate our game world quickly.
 
 ## Obtaining the Template
-The P1 Zelda Template may be obtained by visiting canvas and going to Files -> p1. Click the download button in the corner of the page 
-
-![](http://bit.ly/2zL54ze)
+The P1 Zelda Template may be obtained by visiting canvas and going to Files -> p1. 
 
 ### What is a unitypackage?
 Think of UnityPackages as convenient, re-usable, Unity-oriented zip files. These files package up assets from a unity project (scripts, audio files, art, scenes, prefabs, etc) and may be exported and imported into other projects, providing a convenient way to distribute code and assets.
