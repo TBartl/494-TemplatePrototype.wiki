@@ -98,7 +98,7 @@ If you examine the Tile_NONE prefab, you'll see that it's very plain. It does no
 ![](http://bit.ly/2x3nxWx)
 
 Our goals here are to...
-1. Create a new Tile_SOLID prefab that the player cannot walk through.
+1. Create a new Tile_WALL prefab that the player cannot walk through.
 2. Associate every solid-looking tile in the scene with that prefab.
 
 This is where the "494 -> Modify Tile Prefabs" menu button comes in.
