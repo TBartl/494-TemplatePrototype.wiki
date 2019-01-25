@@ -11,7 +11,7 @@ Think of UnityPackages as convenient, re-usable, Unity-oriented zip files. These
 Once the unitypackage has finished downloading, double click the file to automatically launch Unity.
 Create a new project (if one isn't already open in unity). This window should pop up--
 
-![](https://i.imgur.com/QfukCe7.png)
+![](https://i.imgur.com/vqacgaa.png)
 
 ### What's the "Import Unity Package" window for?
 This window allows you to see everything within the unitypackage before you import it. You may de-select the check boxes next to assets if you don't want them.
